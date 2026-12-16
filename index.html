@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Club Members</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+
+    <style>
+        body {
+            background-color: #fff5f7;
+            color: #5c2c3b;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .checker-card {
+            background-color: #ffffff;
+            border: 2px solid #f8a5c2;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(248, 165, 194, 0.25);
+            max-width: 540px;
+            width: 100%;
+            padding: 2.5rem;
+        }
+
+        .header-title {
+            color: #d83a6f;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .sub-title {
+            color: #b85273;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-control {
+            border: 2px solid #f8a5c2;
+            border-radius: 8px;
+            background-color: #fff9fa;
+        }
+
+        .form-control:focus {
+            border-color: #d83a6f;
+            box-shadow: 0 0 0 0.25rem rgba(216, 58, 111, 0.25);
+            background-color: #ffffff;
+        }
+
+        .btn-custom-add {
+            background-color: #d83a6f;
+            color: #ffffff;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-custom-add:hover {
+            background-color: #b85273;
+            color: #ffffff;
+        }
+
+        .result-box {
+            background-color: #fff0f3;
+            border: 1px dashed #d83a6f;
+            border-radius: 10px;
+            padding: 1.25rem;
+            text-align: left;
+        }
+
+        .footer-text {
+            font-size: 0.75rem;
+            color: #b85273;
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="checker-card text-center">
+        <h1 class="header-title h3 mb-1">School Club Members</h1>
+        <p class="sub-title">MEMBER LIST</p>
+
+        <div class="row g-2 mb-3">
+            <div class="col-sm-6">
+                <input type="text" id="first_name" class="form-control text-center" placeholder="First Name">
+            </div>
+            <div class="col-sm-6">
+                <input type="text" id="last_name" class="form-control text-center" placeholder="Last Name">
+            </div>
+        </div>
+
+        <div class="mb-4">
+            <button type="button" class="btn btn-custom-add w-100 py-2" py-click="add_member">
+                ADD MEMBER
+            </button>
+        </div>
+
+        <div class="result-box">
+            <div id="output" class="fw-medium"></div>
+        </div>
+
+        <div class="footer-text">
+             2026 School Club Members
+        </div>
+    </div>
+
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
